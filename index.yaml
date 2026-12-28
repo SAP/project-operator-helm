@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   project-operator:
   - apiVersion: v2
+    appVersion: v0.1.104
+    created: "2026-12-28T07:22:42.195975251Z"
+    description: A Helm chart for https://github.com/sap/project-operator
+    digest: 87dce9361ad8a10c9705fb717a69bbe9a90f1872eb309b2389cefe3eedbdf397
+    name: project-operator
+    type: application
+    urls:
+    - https://github.com/SAP/project-operator-helm/releases/download/0.1.109/project-operator-0.1.109.tgz
+    version: 0.1.109
+  - apiVersion: v2
     appVersion: v0.1.103
     created: "2026-12-21T08:36:25.253164376Z"
     description: A Helm chart for https://github.com/sap/project-operator
@@ -1091,4 +1101,4 @@ entries:
     urls:
     - https://github.com/SAP/project-operator-helm/releases/download/0.1.0/project-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-21T08:36:25.252724128Z"
+generated: "2026-12-28T07:22:42.195367227Z"
